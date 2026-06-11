@@ -1,0 +1,2008 @@
+@charset "utf-8";
+/* @import url('custom.css');
+@import url('bootstrap.min.css'); */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", serif;
+    font-size: 13px;
+    color: #3a3a3a;
+    font-weight: 400;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.landingPage{
+    width: 100%;
+    min-height: 100vh;
+    background: black;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/safe-vault-water-mark-icon.png) ;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    h1{
+        font-size: 70px;
+        font-weight: 300;
+    }
+
+    .folderCard{
+        background: url(../images/Union.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        text-align: start;
+        z-index: 9;
+    }
+}
+
+.clearfix {
+    clear: both;
+}
+
+.clearfix:before,
+.clearfix:after {
+    display: table;
+    content: "";
+    line-height: 0;
+}
+
+.clearfix:after {
+    clear: both;
+}
+
+.clr,
+.clear {
+    clear: both;
+}
+
+header,
+footer,
+aside,
+article,
+section,
+detail,
+nav,
+figure {
+    position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+ul,
+li,
+ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    outline: none;
+}
+
+a:hover,
+a:focus {
+    text-decoration: none !important;
+    outline: none;
+}
+
+img {
+    border: 0;
+    outline: none;
+    max-width: 100%;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea,
+input[type="button"] {
+    max-width: 100%;
+}
+
+table {
+    width: 100%;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.fltL {
+    float: left;
+}
+
+.fltR {
+    float: right;
+}
+
+.padding_none {
+    padding: 0 !important;
+}
+
+.border_none {
+    border: none !important
+}
+
+.navbar-toggle {
+    background-color: #fff !important;
+}
+
+.icon-bar {
+    background-color: #000 !important;
+}
+
+.p_right0 {
+    padding-right: 0px !important
+}
+
+.p_left0 {
+    padding-left: 0px !important
+}
+
+input[type="date"] {
+    text-transform: uppercase !important;
+}
+
+.Flex {
+    display: flex;
+}
+
+.Green {
+    color: #37a713;
+}
+
+.Red {
+    color: #e21818;
+}
+
+.Blue {
+    color: #139bbf;
+}
+
+.Yellow {
+    color: #feca05;
+}
+
+.Brown {
+    color: #A34C00;
+}
+
+.White {
+    color: #fff;
+}
+
+
+.CheckBox {
+    display: inline-block;
+    position: relative;
+    padding-left: 33px;
+    cursor: pointer;
+    font-size: 14px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-weight: 500;
+    color: #2d2d2d;
+    margin: 0;
+    min-height: 20px;
+}
+
+.CheckBox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0
+}
+
+.CheckBox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 20px;
+    width: 24px;
+    background-color: transparent;
+    border: 1px solid #484847;
+    border-radius: 2px;
+}
+
+.CheckBox:hover input~.checkmark {
+    background-color: #484847;
+    border-color: #484847;
+}
+
+.CheckBox input:checked~.checkmark {
+    background-color: #484847;
+}
+
+.CheckBox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    left: 8px;
+    top: 2px;
+    width: 5px;
+    height: 11px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg)
+}
+
+.CheckBox input:checked~.checkmark:after {
+    display: block
+}
+
+.Switch {
+    position: relative;
+    display: inline-block;
+    width: 45px;
+    height: 22px;
+    margin: 0 5px 0 0;
+    border-radius: 50px;
+}
+
+.Switch input {
+    opacity: 0;
+    width: 0;
+    height: 0
+}
+
+.Switch .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #a5aab4;
+    transition: 0.4s;
+    border-radius: 50px;
+    width: 40px;
+    min-width: auto;
+    border: 1px solid rgb(210, 197, 224);
+}
+
+.Switch .slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #fff;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+.Switch input:checked+.slider {
+    background-color: #4c4e4e;
+}
+
+.Switch input:focus+.slider {
+    box-shadow: 0 0 1px #2196f3
+}
+
+.Switch input:checked+.slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(21px);
+}
+
+
+.WrapperArea {
+    margin-left: 270px;
+    flex: 1 1 auto;
+    width: calc(100% - 270px);
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+    transition: 0.5s all ease-in-out;
+    background-color: #000;
+}
+
+.WrapperArea .WrapperBox {
+    padding: 20px;
+    background-color: #131313;
+    min-height: calc(100vh - 60px);
+    margin-right: 270px;
+}
+
+.Small-Wrapper {
+    background-color: #fff;
+    padding: 25px;
+    /* border:1px solid #dcdcdc */
+}
+
+.Small-Wrapper+.Small-Wrapper {
+    margin-top: 30px
+}
+
+
+.DateDropdown {
+    position: absolute;
+    right: 34px;
+    cursor: pointer;
+    z-index: 100;
+    top: 14px;
+    color: #fff;
+}
+
+.form-group-1 label {
+    font-size: 13px;
+    font-weight: 600;
+    appearance: auto;
+}
+
+.form-control-1 {
+    font-size: 13px;
+    height: 42px !important;
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.form-control-1:focus {
+    box-shadow: none;
+    border: 1px solid black;
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+}
+
+
+.admin-name {
+    font-size: 12px;
+    background: #3b3b3b;
+    padding: 10px;
+    border-radius: 15px;
+    color: #fff;
+}
+
+.Header {
+    /* box-shadow:0 2px 4px rgba(0,0,0,.08);-webkit-box-shadow:0 2px 4px rgba(0,0,0,.08); */
+    width: calc(100% - 535px);
+    height: 60px;
+    text-decoration: none;
+    position: fixed;
+    left: 265px;
+    top: 0;
+    background-color: #000;
+    z-index: 9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Header .HeaderLeft {
+    padding-left: 20px;
+    display: inline-flex;
+}
+
+.Header .HeaderLeft .three-line {
+    background-color: #000;
+    border-radius: 50%;
+    color: #fff;
+    padding: 5px;
+}
+
+.SidenavBar .Logo {
+    width: 265px;
+    background-color: #000;
+    text-align: center;
+    padding: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* box-shadow:0 2px 4px rgba(0,0,0,.08); */
+}
+
+.SidenavBar .Logo img {
+    width: 170px;
+    height: 40px;
+}
+
+.Header .Navigation {
+    transition: all 0.2s ease;
+    margin-left: 0px;
+    padding: 7px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.Header .Navigation .Bell {
+    margin-left: 0px;
+}
+
+.Header .Navigation .Avater {
+    position: relative;
+    display: inline-block
+}
+
+.Header .Navigation .Avater a {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #000;
+    text-decoration: none;
+}
+
+.Header .Navigation .Avater a figure {
+    width: 35px;
+    border-radius: 50%;
+    margin: 0 15px 0 0;
+    overflow: hidden
+}
+
+.Header .Navigation .Avater ul {
+    right: 0;
+    left: auto;
+    top: 100px;
+    border: none;
+    padding: 0;
+    margin: 0;
+    min-width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s all ease-in-out;
+    position: absolute;
+    box-shadow: 0 1px 4px #ddd;
+    background-color: #fff
+}
+
+.Header .Navigation .Avater ul li {
+    margin: 0;
+    border-bottom: 1px solid #d2d3d4
+}
+
+.Header .Navigation .Avater ul li:first-child {
+    background-image: linear-gradient(45deg, #3e4040, #a0a0a0);
+    position: relative;
+    padding: 15px 10px 15px 60px;
+    text-align: left;
+    border-bottom: 1px solid #fff;
+}
+
+.Header .Navigation .Avater ul li figure {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border: 2px solid #fff;
+    overflow: hidden
+}
+
+.Header .Navigation .Avater ul li h4 {
+    color: #fff;
+    font-size: 17px;
+    line-height: 18px
+}
+
+.Header .Navigation .Avater ul li h4 span {
+    font-size: 11px;
+    font-weight: 400
+}
+
+.Header .Navigation .Avater ul li a {
+    color: #4e4e4e;
+    padding: 10px 20px;
+    font-weight: 400;
+    transition: 0.5s all ease-in-out
+}
+
+.Header .Navigation .Avater ul li a span {
+    margin: 0 10px 0 0
+}
+
+.Header .Navigation .Avater ul li a:hover {
+    background-color: #3e4040;
+    color: #fff;
+}
+
+.Header .Navigation .Avater:hover ul {
+    opacity: 1;
+    visibility: visible;
+    top: 115%
+}
+
+.safeVoltInner{
+
+    
+    ::-webkit-scrollbar-track {
+        background: #bbb;
+        border-radius: 0
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        background-color: #000;
+        border-radius: 0;
+        transition: background-color 0.2s linear, width 0.2s ease-in-out;
+        -webkit-transition: background-color 0.2s linear, width 0.2s ease-in-out
+    }
+    
+    ::-webkit-scrollbar {
+        width: 5px;
+        border-radius: 0
+    }
+}
+
+.SidenavBar {
+    height: calc(100% - 0px);
+    position: fixed;
+    width: 270px;
+    top: 0px;
+    padding: 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .1);
+    background-color: #008080;
+}
+
+.SidenavBar ul {
+    margin: 0;
+    padding: 20px 10px 0;
+    height: calc(100vh - 60px);
+    overflow-y: scroll;
+}
+
+.SidenavBar ul li {
+    margin: 0 0 5px 0;
+}
+
+.SidenavBar ul li p {
+    font-size: 12px;
+}
+
+/* .SidenavBar ul li .side-nav-icon{    width: 25px;
+    height: 25px;
+} */
+.SidenavBar ul li a {
+    display: block;
+    cursor: pointer;
+    padding: 15px 20px 15px 70px;
+    transition: 0.5s all ease-in-out;
+    font-size: 14px;
+    text-transform: capitalize;
+    position: relative;
+    /* border-bottom:1px solid #ddd; */
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.SidenavBar ul li a .side-nav-icon {
+    font-size: 15px;
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    left: 13px
+}
+
+.SidenavBar ul li a .side-nav-date {
+    font-size: 10px;
+    display: inline-block;
+    position: absolute;
+    top: 18px;
+    right: 6px
+}
+
+.SidenavBar ul li .dropdown button.dropdown-toggle {
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    width: 30px;
+    height: 30px;
+    border: none;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: 500;
+    outline: 0
+}
+
+.SidenavBar ul li .dropdown ol.dropdown-menu {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border-radius: 0;
+    border: none;
+    float: none;
+    position: relative
+}
+
+.SidenavBar ul li .dropdown ol.dropdown-menu li a {
+    padding: 13px 20px 13px 51px;
+    white-space: inherit
+}
+
+.SidenavBar ul li.active a {
+    background: #fff;
+    color: #000 !important;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* .SidenavBar ul li.active button.dropdown-toggle{background-color:#fff;color:#3e4040} */
+/* .SidenavBar ul li.active .dropdown ol.dropdown-menu li a{background-color:#eaeaea;color:#3e4040} */
+.SidenavBar ul li a span img {
+    transition: 0.5s all ease-in-out;
+}
+
+/* .SidenavBar ul li a span img {filter: brightness(0);} */
+/* .SidenavBar ul li.active a span img,
+.SidenavBar ul li:hover a span img {filter: brightness(1);} */
+
+/* .SidenavBar ul li a.dropdown-toggle:after{content: '\f105';font-family: FontAwesome;position: absolute;top: 20px;right: 15px;font-size: 13px;border: none;font-weight: 700;line-height: 10px;} */
+.SidenavBar ul li ol {
+    position: relative !important;
+    float: none;
+    transform: inherit !important;
+    border: none;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+}
+
+.SidenavBar ul li ol li {
+    margin: 0;
+    padding: 0;
+}
+
+.SidenavBar ul li ol li:last-child {
+    margin-bottom: 0
+}
+
+.SidenavBar ul li ol li a {
+    padding: 15px 0 15px 50px;
+    background: transparent !important;
+    color: #000 !important;
+    font-weight: 400;
+}
+
+.SidenavBar ul li ol li.active a {
+    color: #f98c1c !important;
+}
+
+.SidenavBar ul li.active ol {
+    display: block;
+}
+
+
+.SidenavBar-right {
+    height: calc(100% - 0px);
+    position: fixed;
+    width: 275px;
+    top: 0px;
+    padding: 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .1);
+    background-color: #131313;
+    right: 0px
+}
+
+.SidenavBar-right .SidenavArea {
+    position: fixed;
+    width: 275px;
+    top: 10px;
+    /* left: 10px; */
+    background-color: transparent;
+    /* padding: 10px; */
+    border-radius: 10px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead {
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0 0 10px 10px;
+    position: relative;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead a {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    right: 10px;
+    background-color: #e7050521;
+    top: 10px;
+    border-radius: 5px;
+    color: #cd0606;
+    line-height: 30px;
+    text-align: center;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead figure {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead figure img {
+    width: 50px;
+    height: 50px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead h4 {
+    font-size: 15px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 21px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavHead h4 span {
+    display: block;
+    font-size: 13px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody {
+    height: calc(100vh - 120px);
+    margin: 0;
+    overflow: hidden;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul {
+    overflow: auto;
+    height: calc(100vh - 130px);
+    padding: 0;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul::-webkit-scrollbar {
+    width: 4px;
+    height: 8px
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul::-webkit-scrollbar-track {
+    background: #E3083F;
+    border-radius: 20px
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul::-webkit-scrollbar-thumb {
+    background: #fff;
+    border-radius: 10px
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li a {
+    color: #d8d3d3;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 15px;
+    display: flex;
+    position: relative;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li a .Icon {
+    width: 30px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li a .Text {
+    width: calc(100% - 25px)
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li a.dropdown-toggle {
+    white-space: normal;
+    background: black;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li a.dropdown-toggle:after {
+    content: '\f107';
+    font-family: FontAwesome;
+    position: absolute;
+    top: 18px;
+    right: 8px;
+    font-size: 13px;
+    border: none;
+    font-weight: 700;
+    line-height: 10px;
+    margin: 0
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li .dropdown-menu {
+    position: relative !important;
+    float: none;
+    transform: inherit !important;
+    background-color: #fff0;
+    border: none;
+    box-shadow: none;
+    padding: 10px 0 0 25px;
+    background: black;
+    margin: -14px 10px 0px 10px
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li.active a {
+    border-radius: 0 7px 7px 0;
+    font-weight: 700;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li.active a:before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    width: 15px;
+    height: 100%;
+    top: 0;
+    border-radius: 10px;
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li.active .dropdown-menu {
+    display: block
+}
+
+.SidenavBar-right .SidenavArea .SidenavBody ul li .dropdown-menu li a {
+    background-color: #fff0;
+    color: #d8d3d3;
+}
+
+/* .SidenavBar-right .SidenavArea .SidenavBody ul li .dropdown-menu li.active a{  background: black;
+    margin: 0px 10px;
+    border-radius: 8px;
+    padding-top: 5px;} */
+.SidenavBar-right .SidenavArea .SidenavBody .text-black {
+    color: #000 !important;
+}
+
+.SidenavBar-right .deal-journey {
+    background-color: #252525;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.SidenavBar-right .deal-journey .description {
+    font-size: 12px;
+    color: #676767;
+}
+
+.SidenavBar-right .deal-step {
+    padding: 10px 5px 10px 25px;
+    border-left: 2px solid gray;
+    position: relative;
+    color: #fff;
+}
+
+.SidenavBar-right .deal-step.completed {
+    color: green;
+    border-left-color: green;
+}
+
+.SidenavBar-right .Icon-one {
+    position: absolute;
+    left: -18px;
+    top: 0px;
+    background: black;
+    border-radius: 50%;
+}
+
+.SidenavBar-right .Icon-two {
+    position: absolute;
+    left: -18px;
+    top: 16px;
+    background: black;
+    border-radius: 50%;
+}
+
+.SidenavBar-right .Icon-three {
+    position: absolute;
+    left: -18px;
+    top: 16px;
+    background: black;
+    border-radius: 50%;
+}
+
+.SidenavBar-right .Icon-four {
+    position: absolute;
+    left: -18px;
+    top: 16px;
+    background: black;
+    border-radius: 50%;
+}
+
+/* safe voult file and table page css */
+.Safe-voult-file-container .header {
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.Safe-voult-file-container .header .Back-button {
+    font-size: 18px;
+    color: #fff !important;
+    cursor: pointer;
+}
+
+.converter .header .Back-button {
+    font-size: 18px;
+    color: #fff !important;
+    cursor: pointer;
+}
+
+.Safe-voult-file-container .header .right-side-tab {
+    cursor: pointer;
+}
+
+.Safe-voult-file-container .safe-voult {
+    margin-top: 15px;
+}
+
+.Safe-voult-file-container .safe-voult .Buttons.Buttons-blue {
+    background: #008080;
+}
+
+.Safe-voult-file-container .safe-voult .Buttons {
+    background: #171c25;
+    padding: 8px;
+    border: none;
+    color: #fff;
+    margin-right: 8px;
+}
+
+.Safe-voult-file-container .show {
+    display: inline-flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.Safe-voult-file-container .show h4 {
+    color: #fff;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 17px;
+}
+
+.Safe-voult-file-container .show a {
+    color: #fff;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 17px;
+    letter-spacing: 0px;
+    cursor: pointer;
+}
+
+.Safe-voult-file-container table thead tr th {
+    color: #fff;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    padding: 6px 6px 10px 6px;
+}
+
+.Safe-voult-file-container table tbody tr td {
+    color: #fff;
+    font-weight: 200;
+    font-size: 14px;
+    line-height: 22px;
+    padding: 6px;
+    border-bottom: 1px solid #524a3ee3;
+}
+
+/* safe voult file and table page css */
+
+
+.Button {
+    border: none;
+    padding: 10px 30px;
+    text-align: center;
+    transition: 0.5s all ease-in-out;
+    font-weight: 500 !important;
+    display: inline-block;
+    position: relative;
+    background: #00a884;
+    font-size: 14px !important;
+    color: #fff !important;
+    text-transform: capitalize;
+    letter-spacing: .5px;
+    border-radius: 5px;
+    outline: 0 !important;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.Button a {
+    align-content: center;
+    color: #fff;
+}
+
+.Button:hover {
+    background-position: 0px 80px;
+    color: #fff;
+}
+
+.Button.Cancel {
+    background: #d9d9d9;
+    color: #000 !important;
+    margin: 0 0px 0 5px;
+    padding: 10px 20px;
+}
+
+.Button.Create {
+    color: #fff !important;
+    margin: 0 0px 0 5px;
+    padding: 10px 20px;
+    background: #FFB83A;
+    align-content: center;
+}
+
+.Button.Createblack {
+    background: #FAB12F80;
+    border: 1px solid #FF945780;
+    color: #000 !important;
+    margin: 0 0 20px 0;
+    padding: 10px 20px;
+    align-content: center;
+}
+
+.ButtonBlue {
+    border: none;
+    padding: 10px 30px;
+    text-align: center;
+    transition: 0.5s all ease-in-out;
+    font-weight: 500 !important;
+    display: inline-block;
+    position: relative;
+    background: #339EEA;
+    font-size: 14px !important;
+    color: #fff !important;
+    text-transform: capitalize;
+    letter-spacing: .5px;
+    border-radius: 25px;
+    outline: 0 !important;
+    box-shadow: none;
+}
+
+.ButtonAdd {
+    border: none;
+    padding: 10px 30px;
+    text-align: center;
+    transition: 0.5s all ease-in-out;
+    font-weight: 500 !important;
+    display: inline-block;
+    position: relative;
+    background: linear-gradient(180deg, #010101 0%, #484848 100%);
+
+    font-size: 14px !important;
+    color: #fff !important;
+    text-transform: capitalize;
+    letter-spacing: .5px;
+    border-radius: 10px;
+    outline: 0 !important;
+    box-shadow: none;
+}
+
+.submit-btn {
+    background: #FFB83A;
+    color: white !important;
+    padding: 10px 40px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.Button-invoice {
+    cursor: pointer;
+    border: none;
+    padding: 10px 30px;
+    align-content: center;
+    transition: 0.5s all ease-in-out;
+    font-weight: 500 !important;
+    display: inline-block;
+    position: relative;
+    background: #00a884;
+    font-size: 14px !important;
+    color: #fff !important;
+    text-transform: capitalize;
+    letter-spacing: .5px;
+    border-radius: 5px;
+    outline: 0 !important;
+    box-shadow: none;
+}
+
+.Button-invoice a {
+    align-content: center;
+    color: #fff;
+}
+
+.Button-invoice.Cancel {
+    background: #d9d9d9;
+    color: #000 !important;
+    margin: 0 0px 0 5px;
+    padding: 10px 20px;
+}
+
+
+.heading {
+    font-size: 22px;
+    color: #000;
+    font-weight: 600;
+    align-content: center;
+    padding-left: 20px;
+}
+
+.user-body .Dashboard {
+    background-color: #ffffff;
+}
+
+.user-body .Dashboard figure img {
+    filter: none;
+    border-radius: 50%;
+    width: 40px;
+}
+
+.user-body .Dashboard figure {
+    margin: 0;
+}
+
+.user-body .Dashboard figcaption {
+    display: flex;
+}
+
+.user-body .Dashboard figcaption h4 {
+    color: black;
+    margin: 0;
+}
+
+.user-body .Dashboard a {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.user-body .Dashboard figcaption h2 {
+    font-size: 20px;
+    margin: 0px 0px 0px 30px;
+    color: #55aae0;
+    font-weight: 600;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-group label {
+    color: black;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-control {
+    font-size: 13px;
+    /* height: 42px !important; */
+    border: 1px solid #ced4da !important;
+    appearance: auto;
+}
+
+.form-select {
+    height: 39px !important;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border: black;
+}
+
+
+/* modal file style */
+.file-modal .section {
+    margin-bottom: 15px;
+}
+
+.file-modal .section h3 {
+    margin-bottom: 5px;
+}
+
+.file-modal .user {
+    display: flex;
+    gap: 10px;
+}
+
+.file-modal .user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.file-modal .footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.file-modal .button {
+    background-color: #00a884;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* modal file style */
+
+
+.ModalBox .modal-dialog {
+    max-width: 500px;
+    margin: 50px auto
+}
+
+.ModalBox .BigModal .modal-dialog {
+    max-width: 800px;
+    margin: 50px auto
+}
+
+.ModalBox .modal-dialog .CloseModal {
+    position: absolute;
+    top: -13px;
+    right: -13px;
+    width: 26px;
+    height: 26px;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, .5);
+    text-align: center;
+    color: #000;
+    font-size: 15px;
+    border-radius: 50%;
+    line-height: 22px;
+}
+
+.ModalBox .modal-dialog .Decline {
+    margin: 10px
+}
+
+.ModalBox .modal-dialog .Decline h3 {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+
+.ModalBox .modal-dialog .Decline p {
+    font-size: 16px;
+    font-family: "Roboto";
+    color: #777;
+    text-align: center
+}
+
+.ModalBox .modal-dialog .Decline h4 {
+    margin: 15px 0 0 0;
+    text-align: center
+}
+
+.ModalBox .modal-dialog .Decline h4 a {
+    text-transform: capitalize;
+    margin: 0 0 0 30px;
+    font-size: 17px;
+    color: #49a0d5;
+    font-weight: 400;
+    -webkit-transition: 0.5s all ease-in-out;
+    transition: 0.5s all ease-in-out
+}
+
+.ModalBox .modal-dialog .Decline h4 a:hover {
+    color: #000
+}
+
+.ModalBox .Category h3 {
+    color: #000;
+    text-align: center;
+    font-size: 18px;
+}
+
+.ModalBox .modal-dialog .Decline .logout-button {
+    text-align: center;
+}
+
+.ModalBox .modal-dialog .Decline .logout-button a {
+    width: 40%;
+    margin: 10px 10px 0px 10px;
+    text-align: center;
+}
+
+.ModalBox .modal-dialog .Decline .pdf-button {
+    justify-content: center;
+}
+
+.ModalBox .modal-dialog .Decline .pdf-button a {
+    width: 45%;
+    margin: 10px 10px 0px 10px;
+    text-align: center;
+    display: inline-flex;
+}
+
+
+
+.ModalBox .modal-dialog {
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.ModalBox .BigModal .modal-dialog {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.ModalBox .modal-dialog .CloseModal {
+    position: absolute;
+    top: -13px;
+    right: -13px;
+    width: 26px;
+    height: 26px;
+    background-color: #FFF;
+    border: 2px solid rgba(0, 0, 0, .5);
+    text-align: center;
+    color: #000;
+    font-size: 15px;
+    border-radius: 50%;
+    line-height: 22px;
+}
+
+.ModalBox .modal-dialog .Decline-1 {
+    margin: -17px;
+    background: #FFB83A33;
+    padding: 25px;
+}
+
+.ModalBox .modal-dialog .Decline-1 h3 {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 22px;
+    margin: 0 0 5px;
+    text-align: center
+}
+
+.ModalBox .modal-dialog .Decline-1 p {
+    font-size: 16px;
+    font-family: "Roboto";
+    color: #777;
+    text-align: left
+}
+
+.ModalBox .modal-dialog .Decline-1 h4 {
+    margin: 15px 0 0 0;
+    text-align: right
+}
+
+.ModalBox .modal-dialog .Decline-1 h4 a {
+    text-transform: capitalize;
+    margin: 0 0 0 30px;
+    font-size: 17px;
+    color: #49a0d5;
+    font-weight: 400;
+    -webkit-transition: 0.5s all ease-in-out;
+    transition: 0.5s all ease-in-out
+}
+
+.ModalBox-1 .modal-dialog .Decline-1 h4 a:hover {
+    color: #000
+}
+
+.ModalBox .modal-dialog .Decline-1 .Button.Black {
+    background: #000
+}
+
+.ModalBox .modal-dialog .Decline-1 .Button.Orange {
+    border: 1px solid #000;
+    background: #FFB83A33;
+    color: #000 !important;
+}
+
+.ModalBox .modal-dialog .Category {
+    padding: 10px;
+}
+
+.ModalBox .modal-dialog .Category h3 {
+    text-align: center;
+    font-weight: 700;
+    margin: 0 0 35px 0;
+    border-bottom: 1px solid #ddd;
+    padding: 0 0 15px;
+    font-size: 23px
+}
+
+.ModalBox .modal-dialog .Category h3 span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+.ModalBox .modal-dialog .Category .form-group {
+    margin: 0 0 35px;
+    position: relative
+}
+
+.ModalBox .modal-dialog .Category .form-group label {
+    display: inline-block;
+    text-transform: capitalize;
+    font-weight: 500;
+    color: #000;
+    font-size: 13px;
+    font-family: "Roboto";
+    background-color: #fff;
+    margin: 0;
+    padding: 6px 10px;
+    position: absolute;
+    top: -18px;
+    left: 10px;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.ModalBox .modal-dialog .Category .form-group label.CheckBox {
+    position: relative;
+    top: auto;
+    left: auto;
+    padding: 0 0 0 35px;
+    font-weight: 500;
+    margin: -20px 0 0 0 !important;
+    display: block;
+}
+
+.ModalBox .modal-dialog .Category .form-group .form-control {
+    box-shadow: none;
+    border: 1px solid #c3c3c3;
+    height: auto;
+    font-size: 14px;
+    color: #000;
+    line-height: 22px;
+    font-family: "Roboto";
+    padding: 15px 15px 10px;
+    appearance: auto;
+}
+
+.ModalBox .modal-dialog .Category .form-group textarea.form-control {
+    height: auto
+}
+
+.ModalBox .modal-dialog .Category .CategoryMore {
+    text-align: right;
+    margin: -20px 0 20px 0;
+}
+
+.ModalBox .modal-dialog .Category .CategoryMore a {
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* safevoult login modal css */
+.safevoultlogin-modal h2 {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.safevoultlogin-modal p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.safevoultlogin-modal .pin-input {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.safevoultlogin-modal .pin-input input {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.safevoultlogin-modal .btn {
+    background: #00897b;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.safevoultlogin-modal .btn:hover {
+    background: #00695c;
+}
+
+.safevoultlogin-modal .features {
+    text-align: left;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.safevoultlogin-modal .features li {
+    list-style: none;
+    padding-left: 20px;
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.safevoultlogin-modal .features li::before {
+    content: '\2713';
+    color: green;
+    position: absolute;
+    left: 0;
+}
+
+/* safevoult login modal css*/
+
+.bell .notification {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.bell .notification:last-child {
+    border-bottom: none;
+}
+
+.bell .icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.bell .content {
+    flex-grow: 1;
+}
+
+.bell .title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.bell .time {
+    font-size: 13px;
+    color: #777;
+    margin: 2px 0 0;
+}
+
+.backarrow2 {
+    margin-bottom: 10px;
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+}
+
+.backarrow2 a {
+    color: black;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.CustomSearch {
+    margin: 0 10px;
+    border: 1px solid #191919;
+    height: 50px;
+    width: 190px;
+    background-color: #EBEBEB;
+    border-radius: 8px;
+    position: relative;
+}
+
+/* .CustomSearch i {position: absolute;font-size: 18px;top: 50%;transform: translateY(-50%);left: 20px;} */
+.CustomSearch .searchIcon {
+    position: absolute;
+    font-size: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 20px;
+    color: rgba(154, 160, 166, 1);
+}
+
+.CustomSearch input {
+    border: none !important;
+    outline: none;
+    background-color: #242424;
+    font-size: 20px;
+    height: 100%;
+    font-size: 14px;
+    color: rgba(154, 160, 166, 1);
+    padding: 0 0 0 50px;
+}
+
+.CustomSearch input::placeholder {
+    font-size: 20px;
+    font-size: 14px;
+    color: rgba(154, 160, 166, 1);
+}
+
+.CustomSearch input:focus {
+    background-color: transparent;
+}
+
+
+.CustomFilter {
+    display: flex;
+    justify-content: end;
+}
+
+.CustomFilter .CustomSearch {
+    cursor: pointer;
+    /* flex: 1; */
+}
+
+/* chat-section */
+.chat-containers .chat-sidebar {
+    height: 100%;
+    background: #F9F9F9;
+    padding: 10px;
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+}
+
+.chat-containers .search-bar input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.chat-containers .chat-item {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.chat-containers .chat-item.active {
+    background-color: #e8fff0;
+}
+
+.chat-containers .chat-item .avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #90ee90;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.chat-containers {
+    margin: -20px;
+}
+
+.chat-containers .chat-title {
+    font-weight: bold;
+}
+
+.chat-containers .chat-actions i {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* .chat-containers .chat-panel { background: #F9F9F9; border: 1px solid #E6E6E6; border-radius: 8px;} */
+.chat-containers .chat-header .Chat-header-left {
+    display: inline-flex;
+}
+
+.chat-containers .chat-header .Chat-header-left h4 {
+    color: #fff;
+    font-size: 16px;
+    padding-right: 20px;
+}
+
+.chat-containers .chat-header .Chat-header-left span {
+    color: #676767;
+}
+
+.chat-containers .chat-header .Chat-header-right {
+    display: flex;
+    gap: 9px;
+}
+
+.chat-containers .chat-header .Chat-header-right .iconsWrapper {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.chat-containers .chat-header {
+    padding: 20px;
+    box-shadow: 0px 34px 30px -30px #000000;
+    background: #131313;
+    width: 100%;
+    display: inline-flex;
+    justify-content: space-between;
+}
+
+.chat-containers .chat-messages {
+    background-color: #0D0D0D;
+    position: relative;
+    /* border: 1px solid white; */
+    height: calc(100vh - 245px);
+    overflow-y: auto;
+}
+
+ .water-mark {
+    position: absolute;
+    top: 20%;
+    height: 300px;
+    width: 300px;
+    left: 40%;
+    z-index: 0;
+    opacity: 0.5;
+}
+
+.chat-containers .message {
+    margin-bottom: 10px;
+}
+
+.chat-containers .message.received .images {
+    padding: 10px 0 0 10px;
+}
+
+.chat-containers .message.sent .images-a {
+    padding: 10px 10px 0 0;
+}
+
+.chat-containers .message.received p {
+    margin: -14px 0px 0px 65px;
+    color: #fff;
+}
+
+.chat-containers .message.received .message-text {
+    color: #fff;
+    border-radius: 10px 10px 10px 0;
+    padding: 0px 10px;
+    display: inline-block;
+    width: 50%;
+}
+
+.chat-containers .message.sent {
+    text-align: end;
+}
+
+.chat-containers .message.sent p {
+    color: white;
+    margin: -14px 60px 0px 0px;
+}
+
+.chat-containers .message.sent p.link {
+    color: #13A400;
+    margin: -14px 60px 14px 0px;
+}
+
+.chat-containers .message.sent .message-text {
+    color: white;
+    border-radius: 10px 10px 0 10px;
+    padding: 10px;
+    display: inline-block;
+}
+
+/* .chat-containers .message.sent .message-time{   } */
+.chat-containers .message-time {
+    font-size: 10px;
+    color: #A5A5A5;
+}
+
+.chat-containers .chat-input {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.chat-containers .chat-input input {
+    flex: 1;
+    padding: 10px 10px 10px 110px;
+    outline: none;
+    background: transparent;
+    border: none;
+}
+
+.chat-containers .chat-input input:focus {
+    flex: 1;
+    padding: 10px 10px 10px 110px;
+    outline: none;
+    background: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.chat-containers .chat-input .send-btn {
+    border: none;
+    background: transparent;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* .chat-containers .chat-input .send-btn:hover {background-color: #45a049;} */
+.chat-containers .chat-input {
+    position: relative;
+    background-color: #131313;
+    margin-top: 15px;
+}
+
+.chat-containers .t-icon {
+    position: absolute;
+    left: 17px;
+    cursor: pointer;
+    top: 24px;
+}
+
+.chat-containers .attchment-icon {
+    position: absolute;
+    left: 45px;
+    cursor: pointer;
+    top: 24px;
+}
+
+.chat-containers .sun-icon {
+    position: absolute;
+    left: 65px;
+    cursor: pointer;
+    top: 24px;
+}
+
+.chat-containers .Emoji-icon {
+    position: absolute;
+    left: 85px;
+    cursor: pointer;
+    top: 24px;
+}
+
+/* chat-section */
+
+.safe-voult .UploadBox .Upload {
+    display: inline;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    position: relative;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    padding: 4px;
+    cursor: pointer !important;
+}
+
+/* .UploadBox .Upload {cursor: pointer;} */
+.safe-voult .UploadBox .Upload span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #7D7D7D;
+    display: flex;
+}
+
+.safe-voult .UploadBox .Upload input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    opacity: 0
+}
+
+.safe-voult .UploadBox figure {
+    margin: 0 auto 0;
+    width: 170px
+}
+
+
+.converter .converter-container {
+    display: flex;
+    gap: 20px;
+}
+
+.converter .converter-card {
+    background: black;
+    padding: 20px;
+    width: 25%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.converter .converter-icon {
+    font-size: 30px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.converter .converter-word {
+    color: #2b579a;
+}
+
+.converter .converter-ppt {
+    color: #d24726;
+}
+
+.converter h2 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: gray;
+}
+
+.converter p {
+    font-size: 14px;
+    color: gray;
+}
+
+.UploadBox .Upload {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    margin: 0 24px;
+}
+
+.UploadBox .Upload i {
+    font-size: 24px
+}
+
+.UploadBox .Upload span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    text-transform: capitalize;
+    display: block;
+}
+
+.UploadBox .Upload input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    opacity: 0
+}
+
+.UploadBox figure {
+    margin: 0 auto 0;
+    width: 170px
+}
+
+.verifyBtn{
+    background: rgba(0, 128, 128, 1);
+    color: white;
+    box-shadow: 0px 0px 0px 1px rgba(0, 128, 128, 1);
+}

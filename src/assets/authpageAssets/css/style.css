@@ -1,0 +1,3280 @@
+@charset "utf-8";
+/* CSS Document */
+
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px;
+    color: #3a3a3a;
+    font-weight: 400;
+    position: relative;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.clearfix {
+    zoom: 1;
+}
+
+.clearfix:before,
+.clearfix:after {
+    display: table;
+    content: "";
+    line-height: 0;
+}
+
+.clearfix:after {
+    clear: both;
+}
+
+.clr,
+.clear {
+    clear: both;
+}
+
+header,
+footer,
+aside,
+article,
+section,
+nav,
+figure {
+    position: relative;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+ul,
+li,
+ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    outline: none !important;
+    cursor: pointer;
+}
+
+a:hover,
+a:focus {
+    text-decoration: none !important;
+    outline: none;
+}
+
+img {
+    border: 0;
+    outline: none;
+    max-width: 100%;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea,
+input[type="button"] {
+    max-width: 100%;
+}
+
+table {
+    width: 100%;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.fltL {
+    float: left;
+}
+
+.fltR {
+    float: right !important;
+}
+
+.padding_none {
+    padding: 0 !important;
+}
+
+.border_none {
+    border: none !important
+}
+
+.navbar-toggle {
+    background-color: #fff !important;
+}
+
+.icon-bar {
+    background-color: #000 !important;
+}
+
+.p_right0 {
+    padding-right: 0px !important
+}
+
+.p_left0 {
+    padding-left: 0px !important
+}
+
+.margin0 {
+    margin: 0 !important
+}
+
+input[type=date].form-control {
+    text-transform: uppercase !important;
+}
+
+select {
+    cursor: pointer;
+    outline: 0;
+}
+
+.CheckBox {
+    display: inline-block;
+    position: relative;
+    padding-left: 33px;
+    cursor: pointer;
+    font-size: 14px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin: 0;
+    min-height: 20px;
+}
+
+.CheckBox input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0
+}
+
+.CheckBox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 23px;
+    width: 23px;
+    background-color: transparent;
+    border: 1px solid #07152926;
+    border-radius: 6px;
+}
+
+/* .CheckBox:hover input~.checkmark{} */
+.CheckBox input:checked~.checkmark {
+    background-color: #f4f4f4;
+}
+
+.CheckBox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    left: 8px;
+    top: 4px;
+    width: 6px;
+    height: 11px;
+    border: solid #5B415E;
+    border-width: 0 2px 2px 0;
+    transform: rotate(52deg);
+}
+
+.CheckBox input:checked~.checkmark:after {
+    display: block
+}
+
+.Switch {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    margin: 0;
+    padding: 2px 0 3px 50px;
+    font-weight: 400;
+    font-size: 12px;
+    color: #646467;
+}
+
+.Switch input {
+    opacity: 0;
+    width: 0;
+    height: 0
+}
+
+.Switch .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #fff;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+    height: 21px;
+    border-radius: 50px;
+    width: 40px;
+    border: 1px solid #5B415E;
+    min-width: auto;
+}
+
+.Switch .slider:before {
+    position: absolute;
+    content: "";
+    height: 13px;
+    width: 13px;
+    left: 3px;
+    bottom: 0;
+    top: 0;
+    background: #5B415E;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.Switch input:checked+.slider {
+    background: #5B415E;
+}
+
+.Switch input:checked+.slider:before {
+    -webkit-transform: translateX(19px);
+    transform: translateX(19px);
+    background: #fff
+}
+
+.LoginArea {
+    background-color: #F4F4F4;
+    display: flex;
+    padding: 10px
+}
+
+.LoginArea .LoginLeft {
+    width: 50%;
+    min-height: calc(100vh - 20px);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 0 1rem;
+    /* border: 1px solid red; */
+}
+
+
+.LoginArea .LoginLeft .Copyright {
+    width: 100%;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 10px 0
+}
+
+.LoginArea .LoginLeft .Copyright p {
+    color: #888E9E;
+    font-size: 13px
+}
+
+.LoginArea .LoginLeft .Copyright p a {
+    color: #000
+}
+
+.LoginArea .LoginLeft article {
+    max-width: 550px;
+    width: 100%;
+    /* padding: 150px 0 100px; */
+}
+
+.LoginArea .LoginLeft article aside {
+    text-align: center;
+    margin: 0 0 30px 0
+}
+
+.LoginArea .LoginLeft article aside h3 {
+    color: #0F0F10;
+    font-size: 35px;
+    margin: 0 0 15px 0;
+    font-weight: 600
+}
+
+.LoginArea .LoginLeft article aside h6 {
+    color: #888E9E;
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px
+}
+
+.LoginArea .LoginLeft article aside h6 strong {
+    color: #000;
+    font-weight: 400
+}
+
+.LoginArea .LoginLeft article aside ul {
+    display: flex;
+    margin: 40px 0 20px 0
+}
+
+.LoginArea .LoginLeft article aside ul li {
+    width: 100%;
+    padding: 0 5px
+}
+
+.LoginArea .LoginLeft article aside ul li a {
+    display: block;
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 10px 0;
+    color: #323741;
+    font-weight: 500
+}
+
+.LoginArea .LoginLeft article aside ul li a span {
+    display: inline-block;
+    width: 22px;
+    margin: 0 5px 0 0
+}
+
+.LoginArea .LoginLeft article aside p {
+    position: relative;
+    text-align: center
+}
+
+.LoginArea .LoginLeft article aside p:before {
+    content: '';
+    position: absolute;
+    background: #EAEDF2;
+    width: 100%;
+    height: 2px;
+    left: 0;
+    top: 15px
+}
+
+.LoginArea .LoginLeft article aside p span {
+    width: 40px;
+    display: block;
+    height: 30px;
+    background: #f4f4f4;
+    text-transform: uppercase;
+    color: #888E9E;
+    line-height: 30px;
+    position: relative;
+    margin: auto
+}
+
+.LoginArea .LoginLeft article .form-group {
+    position: relative;
+    margin: 0 0 20px 0
+}
+
+.LoginArea .LoginLeft article .form-group label {
+    font-weight: 500;
+    color: #0F0F10;
+    font-size: 14px;
+    display: block
+}
+
+.LoginArea .LoginLeft article .form-group label sup {
+    color: #cc0909;
+    font-size: 16px;
+    top: -1px;
+    left: 3px
+}
+
+.LoginArea .LoginLeft article .form-group .form-control {
+    box-shadow: none;
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    height: auto;
+    padding: 11px 15px 11px 40px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 7px
+}
+
+.LoginArea .LoginLeft article .form-group .Icon {
+    border-radius: 4px;
+    position: absolute;
+    left: 10px;
+    z-index: 1;
+    top: 40px;
+    color: #000;
+    width: 20px
+}
+
+.LoginArea .LoginLeft article .form-group .OTPBox {
+    display: flex;
+    justify-content: center;
+    margin: 60px 0 50px
+}
+
+.LoginArea .LoginLeft article .form-group .OTPBox .form-control {
+    padding: 0;
+    text-align: center;
+    width: 56px;
+    height: 50px;
+    font-size: 20px;
+    margin: 0 8px
+}
+
+.LoginArea .LoginLeft article .form-group .OTPBox .form-control:not(:placeholder-shown) {
+    border-color: #5B415E;
+}
+
+.LoginArea .LoginLeft article .Forgot {
+    text-align: right;
+    margin: -10px 0 15px 0
+}
+
+.LoginArea .LoginLeft article .Forgot a {
+    color: #5B415E
+}
+
+.LoginArea .LoginLeft article button {
+    width: 100%;
+    background-color: #5B415E;
+    border: none;
+    color: #fff;
+    padding: 10px 0;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: .5px
+}
+
+.LoginArea .LoginLeft article button.Verify {
+    width: 80%;
+    margin: auto;
+    display: block
+}
+
+.LoginArea .LoginLeft article p {
+    color: #323742;
+    text-align: center;
+    margin: 40px 0 0
+}
+
+.LoginArea .LoginLeft article p span {
+    color: #5B415E
+}
+
+.LoginArea .LoginLeft article .form-group .CheckBox {
+    font-weight: 400;
+    font-size: 15px
+}
+
+.LoginArea .LoginLeft article .form-group .CheckBox a {
+    color: #5B415E;
+    text-decoration: underline
+}
+
+.LoginArea .LoginLeft article figcaption {
+    margin: 15px 0 0 0
+}
+
+.LoginArea .LoginLeft article figcaption p {
+    color: #323742
+}
+
+.LoginArea .LoginLeft article figcaption p a {
+    color: #5B415E;
+    text-decoration: underline
+}
+
+.LoginArea .LoginRight {
+    width: 50%;
+    background-color: #5B415E;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: calc(100vh - 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../images/Pattern.png);
+    background-position: 0 0;
+    background-size: cover
+}
+
+.LoginArea .LoginRight figcaption {
+    max-width: 75%;
+    color: #fff
+}
+
+.LoginArea .LoginRight figcaption h3 {
+    font-size: 40px;
+    font-weight: 500;
+    margin: 0 0 20px 0
+}
+
+.LoginArea .LoginRight figcaption p {
+    font-size: 16px
+}
+
+.LoginArea .LoginRight figcaption figure {
+    margin: 0 0 0 0
+}
+
+.RegistrationArea {
+    width: 100%;
+}
+
+.RegistrationArea .RegistrationHead {
+    width: 100%;
+    position: relative;
+    padding: 40px 40px
+}
+
+.RegistrationArea .RegistrationBox {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto
+}
+
+.RegistrationArea .RegistrationHead .Logo {
+    position: absolute;
+    width: 100px;
+    top: 24px
+}
+
+.RegistrationArea .RegistrationHead ul {
+    display: flex
+}
+
+.RegistrationArea .RegistrationHead ul li {
+    width: 100%;
+    border: 1px solid #D9DEE9;
+    padding: 15px 20px;
+    position: relative
+}
+
+.RegistrationArea .RegistrationHead ul li:first-child {
+    border-radius: 10px 0 0 10px
+}
+
+.RegistrationArea .RegistrationHead ul li:last-child {
+    border-radius: 0 10px 10px 0
+}
+
+.RegistrationArea .RegistrationHead ul li p {
+    color: #888E9E;
+    font-size: 14px;
+    margin: 0 0 5px 0
+}
+
+.RegistrationArea .RegistrationHead ul li h6 {
+    font-size: 14px;
+    color: #0F0F10;
+    font-weight: 500;
+    letter-spacing: .4px
+}
+
+.RegistrationArea .RegistrationHead ul li .Icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #fff;
+    font-size: 13px
+}
+
+.RegistrationArea .RegistrationHead ul li .Icon img {
+    max-width: 19px
+}
+
+.RegistrationArea .RegistrationHead ul li.Current {
+    border-color: #5B415E
+}
+
+.RegistrationArea .RegistrationHead ul li.Current h6 {
+    color: #5B415E
+}
+
+.RegistrationArea .RegistrationHead ul li.Complete {
+    border-color: #5B415E;
+    background-color: #5B415E
+}
+
+.RegistrationArea .RegistrationHead ul li.Complete .Icon {
+    display: block
+}
+
+.RegistrationArea .RegistrationHead ul li.Complete p {
+    color: #fff
+}
+
+.RegistrationArea .RegistrationHead ul li.Complete h6 {
+    color: #fff
+}
+
+.RegistrationArea .RegistrationBody {
+    background-color: #F4F4F4;
+    width: 100%;
+    padding: 50px 0
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile figure {
+    margin: 0 15px 0 0;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    overflow: hidden
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile figcaption {
+    display: flex;
+    align-items: center
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile figcaption span {
+    background-color: #EAEDF2;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 8px;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: .5px;
+    position: relative;
+    margin: 0 10px 0 0
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile figcaption span input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    text-indent: -100px;
+    opacity: 0
+}
+
+.RegistrationArea .RegistrationBody .RegistrationProfile figcaption p {
+    color: #888E9E
+}
+
+.RegistrationArea .RegistrationBody .form-group {
+    margin: 0 0 20px 0;
+    position: relative
+}
+
+.RegistrationArea .RegistrationBody .form-group label {
+    font-weight: 500;
+    color: #0F0F10;
+    font-size: 14px;
+    display: block
+}
+
+.RegistrationArea .RegistrationBody .form-group label sup {
+    color: #cc0909;
+    font-size: 16px;
+    top: -1px;
+    left: 3px
+}
+
+.RegistrationArea .RegistrationBody .form-group .form-control {
+    box-shadow: none;
+    border: 1px solid #d4d4d4;
+    height: auto;
+    padding: 11px 15px 11px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 7px
+}
+
+.RegistrationArea .RegistrationBody .form-group .Send {
+    color: #5B415E;
+    font-weight: 500;
+    position: absolute;
+    right: 15px;
+    top: 32px
+}
+
+.RegistrationArea .RegistrationBody .form-group .UploadBox aside {
+    box-shadow: none;
+    border: 1px solid #d4d4d4;
+    height: auto;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 7px;
+    background-color: #fff;
+    position: relative;
+    text-align: center;
+    margin: 0 0 10px 0
+}
+
+.RegistrationArea .RegistrationBody .form-group .UploadBox aside input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    text-indent: -100px;
+    opacity: 0
+}
+
+.RegistrationArea .RegistrationBody .form-group .UploadBox aside img {
+    max-height: 25px
+}
+
+.RegistrationArea .RegistrationBody .form-group .UploadBox aside span {
+    display: block;
+    color: #888E9E;
+    margin: 5px 0 0 0
+}
+
+.RegistrationArea .RegistrationBody .form-group .UploadBox p {
+    color: #888E9E
+}
+
+.RegistrationArea .RegistrationFooter {
+    padding: 30px 0
+}
+
+.RegistrationArea .RegistrationFooter button {
+    width: 100%;
+    outline: 0;
+    border: 2px solid;
+    padding: 10px 0;
+    border-radius: 8px
+}
+
+.RegistrationArea .RegistrationFooter button.Back {
+    border-color: #5B415E;
+    background-color: #fff;
+    color: #5B415E
+}
+
+.RegistrationArea .RegistrationFooter button.Proceed {
+    background: #5B415E;
+    color: #fff;
+    border-color: #5B415E
+}
+
+.RegistrationArea .RegistrationFooter .RegistrationBox {
+    display: flex;
+    gap: 15px
+}
+
+/* .SidenavArea {
+    background: #5B415E;
+    width: 275px;
+    height: calc(100vh - 70px);
+    padding: 25px;
+    position: fixed;
+    left: 0;
+    top: 70px
+}
+
+.SidenavArea ul {
+    height: 100%;
+    position: relative
+}
+
+.SidenavArea ul li {
+    margin: 0 0 10px 0
+}
+
+.SidenavArea ul li:last-child {
+    position: absolute;
+    bottom: 0;
+    margin: 0;
+    width: 100%
+}
+
+.SidenavArea ul li p {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500
+}
+
+.SidenavArea ul li a {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 7px;
+    position: relative
+}
+
+.SidenavArea ul li a:before {
+    content: '\f105';
+    font-family: FontAwesome;
+    color: #000;
+    position: absolute;
+    top: 11px;
+    right: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    display: none
+}
+
+.SidenavArea ul li a .Icon {
+    max-width: 20px;
+    filter: brightness(0) invert(1);
+    margin: 0 10px 0 0
+}
+
+.SidenavArea ul li.active a {
+    background-color: #fff;
+    color: #000
+}
+
+.SidenavArea ul li.active a:before {
+    display: block
+}
+
+.SidenavArea ul li.active a .Icon {
+    filter: brightness(0)
+} */
+
+.HeaderArea {
+    background: #5B415E;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 9;
+}
+
+.HeaderArea .Logo {
+    width: 275px;
+    border-bottom: 1px solid #EAEDF2;
+    height: 70px;
+    border-right: 1px solid #EAEDF2;
+    text-align: center;
+    line-height: 70px
+}
+
+.HeaderArea .Logo img {
+    max-width: 260px
+}
+
+.HeaderArea .Navigation {
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 275px);
+    padding: 0 15px
+}
+
+.HeaderArea .Navigation .Search {
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 5px 10px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center
+}
+
+.HeaderArea .Navigation .Search .Icon {
+    max-width: 18px;
+    margin: 0 8px 0 0
+}
+
+.HeaderArea .Navigation .Search input {
+    border: none;
+    outline: 0;
+    min-width: 220px
+}
+
+.HeaderArea .Navigation .Search .label {
+    border: 1px solid #EAEDF2;
+    padding: 4px 10px;
+    border-radius: 7px;
+    color: #888E9E;
+    font-weight: 600
+}
+
+.HeaderArea .Navigation .Navi ul {
+    display: flex
+}
+
+.HeaderArea .Navigation .Navi ul li {
+    margin: 0 0 0 15px
+}
+
+.HeaderArea .Navigation .Navi ul li.Icon a {
+    display: inline-flex;
+    width: 45px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 7px;
+    align-items: center;
+    justify-content: center;
+    position: relative
+}
+
+.HeaderArea .Navigation .Navi ul li.Icon a.dropdown-toggle:after {
+    content: none
+}
+
+.HeaderArea .Navigation .Navi ul li.Icon a img {
+    max-width: 25px
+}
+
+.HeaderArea .Navigation .Navi ul li.Icon a span {
+    position: absolute;
+    background: #DE2C41;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    top: 4px;
+    right: 10px
+}
+
+.HeaderArea .Navigation .Navi ul li.Icon.Vault a {
+    width: auto;
+    padding: 0 30px;
+    color: #555F75;
+    font-weight: 500
+}
+
+.HeaderArea .Navigation .Navi ul li aside {
+    display: flex;
+    align-items: center
+}
+
+.HeaderArea .Navigation .Navi ul li aside span {
+    width: 40px;
+    margin: 0 8px 0 0
+}
+
+.HeaderArea .Navigation .Navi ul li aside p {
+    color: #fff
+}
+
+.HeaderArea .Navigation .Navi ul li aside p strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 500
+}
+
+.HeaderArea .Navigation .Navi ul li aside p span {
+    margin: 0;
+    font-size: 12px
+}
+
+.HeaderArea .Navigation .NotifyBox {
+    min-width: 425px;
+    right: -220px;
+    left: auto !important;
+    float: none;
+    top: 65px !important;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #E9ECEF;
+    box-shadow: 0 16px 48px 0 #0000002B;
+    border-radius: 12px;
+    transform: inherit !important;
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyHead {
+    padding: 15px 20px;
+    border-bottom: 1px solid #E9ECEF
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyHead h4 {
+    font-size: 18px;
+    color: #0F0F10
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article {
+    max-height: 340px;
+    overflow: auto
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article::-webkit-scrollbar {
+    width: 8px;
+    height: 8px
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article::-webkit-scrollbar-thumb {
+    background: #CED4DA
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside {
+    padding: 20px 20px 20px 40px;
+    align-items: normal;
+    cursor: pointer
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside span.Status {
+    position: absolute;
+    margin: 0;
+    width: 8px;
+    height: 8px;
+    background: #ADB5BD;
+    border-radius: 50%;
+    left: 22px;
+    top: 40px
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside figure {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    margin: 0
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside figcaption {
+    width: calc(100% - 40px);
+    padding: 0 0 0 10px
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside figcaption span {
+    float: right;
+    width: auto !important;
+    font-size: 13px;
+    font-weight: 500;
+    color: #6C757D;
+    margin: 0 !important;
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside figcaption h6 {
+    color: #1C1C1C;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0 0 5px 0
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside figcaption p {
+    color: #8E8E8E !important;
+    font-size: 13px;
+    font-weight: 500
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside.Unread {
+    background: #F8F9FA
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyBody article aside.Unread .Status {
+    background: #0D6EFD
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyFooter {
+    border-top: 1px solid #E9ECEF;
+    text-align: center;
+    padding: 5px 0
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyFooter a {
+    width: auto !important;
+    color: #5B415E;
+    font-weight: 500;
+    font-size: 14px
+}
+
+.HeaderArea .Navigation .NotifyBox .NotifyFooter a i {
+    color: #000;
+    margin: 0 0 0 10px
+}
+
+/* .WrapperArea {
+    margin: 70px 0 0 275px;
+    height: calc(100vh - 70px);
+}
+
+.WrapperArea .WrapperBox {
+    background: #F4F4F4;
+    width: 100%;
+    padding: 20px;
+    min-height: calc(100vh - 70px);
+} */
+
+.TitleBox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 20px 0;
+}
+
+.TitleBox h4 {
+    margin: 0;
+    font-weight: 500;
+    text-transform: capitalize;
+    font-size: 18px;
+    color: #0F0F10;
+}
+
+.TitleBox .Link {
+    padding: 9px 15px;
+    background-color: #5B415E;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.KnowledgeArea .Search {
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 14px 20px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    margin: 0 0 20px 0;
+}
+
+.KnowledgeArea .Search .Icon {
+    max-width: 18px;
+    margin: 0 8px 0 0
+}
+
+.KnowledgeArea .Search input {
+    border: none;
+    outline: 0;
+    min-width: 275px;
+}
+
+.KnowledgeArea .card {
+    border: 1px solid #e9e9e9;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 0 0 20px 0;
+}
+
+.KnowledgeArea .card .card-header {
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 0;
+    padding: 15px 55px 15px 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none
+}
+
+.KnowledgeArea .card .card-header:after {
+    content: '\f107';
+    font-family: FontAwesome;
+    color: #000;
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 14px;
+    transition: 0.5s all ease-in-out
+}
+
+.KnowledgeArea .card .card-header[aria-expanded="true"]:after {
+    transform: rotate(180deg)
+}
+
+.KnowledgeArea .card .card-header h4 {
+    font-size: 16px;
+    color: #000;
+    font-weight: 600;
+}
+
+.KnowledgeArea .card .card-header h4 span {
+    margin: 0 10px 0 0
+}
+
+.KnowledgeArea .card .card-header a {
+    color: #000;
+    font-size: 14px
+}
+
+.KnowledgeArea .card .card-body {
+    padding: 5px 20px 20px 20px;
+}
+
+.KnowledgeArea .card .card-body:before {
+    content: none
+}
+
+.KnowledgeArea .card .card-body p {
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #404040
+}
+
+.KnowledgeArea .card .card-body p+p {
+    margin-top: 15px
+}
+
+.KnowledgeArea #accordion+h6 {
+    font-size: 14px;
+    color: #000000;
+    font-weight: 500;
+}
+
+.KnowledgeArea #accordion+h6 a {
+    color: #5B415E;
+}
+
+.SubscriptionBox {
+    display: flex;
+    gap: 15px
+}
+
+.SubscriptionBox .Subscription {
+    width: 100%;
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 550px;
+    position: relative
+}
+
+.SubscriptionBox .Subscription h6 {
+    color: #0F0F10;
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 500
+}
+
+.SubscriptionBox .Subscription h3 {
+    color: #0F0F10;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+    font-size: 32px
+}
+
+.SubscriptionBox .Subscription h3 span {
+    font-size: 20px;
+    color: #6A74A5;
+    font-weight: 400
+}
+
+.SubscriptionBox .Subscription p {
+    color: #6A74A5;
+    font-weight: 400;
+    margin: 0 0 15px 0
+}
+
+.SubscriptionBox .Subscription button {
+    width: 100%;
+    background: #5B415E;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: .5px;
+    font-size: 16px;
+    padding: 10px 0;
+    border-radius: 7px;
+    border: 1px solid #5B415E
+}
+
+.SubscriptionBox .Subscription ul {
+    margin: 15px 0 0 0
+}
+
+.SubscriptionBox .Subscription ul li {
+    margin: 0 0 15px 0;
+    position: relative;
+    padding: 0 0 0 26px;
+    color: #3A3F63
+}
+
+.SubscriptionBox .Subscription ul li span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px
+}
+
+.SubscriptionBox .Subscription .Badge {
+    position: absolute;
+    right: 0;
+    background-color: #fff;
+    padding: 10px 15px 10px 35px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
+    color: #000
+}
+
+.SubscriptionBox .Subscription .Badge:before {
+    content: '';
+    width: 0;
+    height: 0;
+    border-top: 19px solid #fff0;
+    border-bottom: 19px solid #fff0;
+    border-left: 13px solid #5B415E;
+    position: absolute;
+    top: 0;
+    left: 0
+}
+
+.SubscriptionBox .Subscription.Active {
+    background-color: #5B415E
+}
+
+.SubscriptionBox .Subscription.Active h6 {
+    color: #fff
+}
+
+.SubscriptionBox .Subscription.Active h3 {
+    color: #fff
+}
+
+.SubscriptionBox .Subscription.Active h3 span {
+    color: #E2E2E4
+}
+
+.SubscriptionBox .Subscription.Active p {
+    color: #fff
+}
+
+.SubscriptionBox .Subscription.Active button {
+    border-color: #fff
+}
+
+.SubscriptionBox .Subscription.Active ul li {
+    color: #fff
+}
+
+.SubscriptionBox .Subscription.Active ul li span {
+    filter: brightness(0) invert(1)
+}
+
+.NavChatArea {
+    width: 365px;
+    position: fixed;
+    right: 0;
+    top: 0;
+    background-color: #fff;
+    z-index: 9;
+    box-shadow: -6px 0 24px -2px #47546714;
+    height: 100vh;
+    transition: 0.5s all ease-in-out;
+    transform: translate(120%, 0px);
+}
+
+.NavChatArea .NavChatHead {
+    padding: 13px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.NavChatArea .NavChatHead h4 {
+    color: #1C1C1C;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.NavChatArea .NavChatHead button {
+    border: none;
+    background: #fff0;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #4F5B80
+}
+
+.NavChatArea .NavChatBody {
+    padding: 15px;
+    height: calc(100vh - 100px)
+}
+
+.NavChatArea .NavChatBody ul {
+    overflow: auto;
+    height: 100%;
+    padding: 0 10px 0 0;
+    margin: 0 -5px 0 0
+}
+
+.NavChatArea .NavChatBody ul::-webkit-scrollbar {
+    width: 5px;
+    height: 8px
+}
+
+.NavChatArea .NavChatBody ul::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.NavChatArea .NavChatBody ul::-webkit-scrollbar-thumb {
+    background: #CED4DA;
+    border-radius: 10px
+}
+
+.NavChatArea .NavChatBody ul li a {
+    display: flex;
+    position: relative;
+    padding: 14px;
+    border-radius: 10px
+}
+
+.NavChatArea .NavChatBody ul li.Unread a {
+    background-color: #F5F5F5
+}
+
+.NavChatArea .NavChatBody ul li a figure {
+    width: 35px;
+    height: 35px;
+    margin: 0
+}
+
+.NavChatArea .NavChatBody ul li a figcaption {
+    padding: 0 0 0 10px
+}
+
+.NavChatArea .NavChatBody ul li a figcaption h6 {
+    color: #1C1C1C;
+    font-size: 14px;
+    font-weight: 600
+}
+
+.NavChatArea .NavChatBody ul li a figcaption p {
+    color: #8E8E8E;
+    font-weight: 400
+}
+
+.NavChatArea .NavChatBody ul li a .Time {
+    color: #6C757D;
+    font-weight: 500;
+    position: absolute;
+    right: 10px;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 17px;
+    line-height: 17px;
+    font-size: 12px
+}
+
+.NavChatArea .NavChatFooter {
+    border-top: 1px solid #E9ECEF;
+    text-align: center;
+    padding: 15px 0;
+    background-color: #fff
+}
+
+.NavChatArea .NavChatFooter a {
+    width: auto !important;
+    color: #5B415E;
+    font-weight: 500;
+    font-size: 14px
+}
+
+.NavChatArea .NavChatFooter a i {
+    color: #000;
+    margin: 0 0 0 10px
+}
+
+.MiniChatArea {
+    position: absolute;
+    bottom: 0;
+    left: -365px;
+    width: 365px;
+    background-color: #fff;
+    border: 1px solid #E7E7EC;
+    border-radius: 10px;
+    display: none
+}
+
+.MiniChatArea .MiniChatHead {
+    border-bottom: 1px solid #E9ECEF;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between
+}
+
+.MiniChatArea .MiniChatHead figcaption {
+    position: relative;
+    padding: 0 0 0 43px
+}
+
+.MiniChatArea .MiniChatHead figcaption .Icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 35px
+}
+
+.MiniChatArea .MiniChatHead figcaption h6 {
+    color: #1C1C1C;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 2px 0
+}
+
+.MiniChatArea .MiniChatHead figcaption p {
+    color: #8E8E8E;
+    font-weight: 400;
+    font-size: 12px
+}
+
+.MiniChatArea .MiniChatHead aside button {
+    border: none;
+    background: #fff0;
+    font-weight: 500;
+    color: #4F5B80;
+    width: 30px;
+    height: 30px
+}
+
+.MiniChatArea .MiniChatHead aside button.Bookmark {
+    font-size: 20px
+}
+
+.MiniChatArea .MiniChatHead aside button.Close {
+    font-size: 22px
+}
+
+.MiniChatArea .MiniChatBody {
+    padding: 15px
+}
+
+.MiniChatArea .MiniChatBody ul li {
+    position: relative;
+    padding: 10px 10px 10px 50px;
+    border-radius: 10px
+}
+
+.MiniChatArea .MiniChatBody ul li+li {
+    margin-top: 25px
+}
+
+.MiniChatArea .MiniChatBody ul li .Icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: 10px;
+    top: 10px
+}
+
+.MiniChatArea .MiniChatBody ul li p {
+    font-size: 15px;
+    color: #000
+}
+
+.MiniChatArea .MiniChatBody ul li.OtherMessage {
+    background-color: #fff
+}
+
+.MiniChatArea .MiniChatBody ul li.Mymessage {
+    background-color: #D0E5FF
+}
+
+.MiniChatArea .MiniChatFooter {
+    border-top: 1px solid #E9ECEF;
+    text-align: center;
+    padding: 10px 10px;
+    background-color: #fff;
+    display: flex;
+    position: relative
+}
+
+.MiniChatArea .MiniChatFooter input {
+    width: 100%;
+    background-color: #F8F9FA;
+    border: none;
+    font-size: 14px;
+    padding: 12px 70px 12px 15px;
+    outline: none
+}
+
+.MiniChatArea .MiniChatFooter button {
+    position: absolute;
+    right: 20px;
+    border: none;
+    background-color: #fff0;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 20px
+}
+
+.MiniChatArea .MiniChatFooter button img {
+    width: 25px;
+    margin: 0 5px 0 0
+}
+
+.CommonLinks {
+    margin: 0 0 20px 0
+}
+
+.CommonLinks ul {
+    background-color: #fff;
+    display: inline-block;
+    padding: 5px;
+    border-radius: 6px
+}
+
+.CommonLinks ul li {
+    display: inline-block
+}
+
+.CommonLinks ul li a {
+    background-color: #fff;
+    color: #555F75;
+    padding: 10px 30px;
+    display: block;
+    border-radius: 6px;
+    font-weight: 500
+}
+
+.CommonLinks ul li.active a {
+    background-color: #5B415E;
+    color: #fff
+}
+
+.CommonTabs .nav-tabs {
+    border: none;
+    margin: 0 0 15px 0
+}
+
+.CommonTabs .nav-tabs .nav-item {
+    margin: 0 10px 0 0
+}
+
+.CommonTabs .nav-tabs .nav-item .nav-link {
+    border: 1px solid #eaedf2;
+    margin: 0;
+    background-color: #fff;
+    border-radius: 7px;
+    color: #323741;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 9px 20px
+}
+
+.CommonTabs .nav-tabs .nav-item .nav-link.active {
+    background-color: #5B415E;
+    color: #fff;
+    border-color: #5B415E
+}
+
+.TableList table {
+    border-radius: 10px;
+    overflow: hidden
+}
+
+.TableList table tr th {
+    /* background: #f8fafb; */
+    padding: 13px 10px;
+    color: #323741;
+    font-weight: 400
+}
+
+.TableList table tr td {
+    color: #0F0F10;
+    font-weight: 500;
+    padding: 20px 10px;
+    /* background-color: #fff; */
+    font-size: 13px
+}
+
+.TableList table tr td .Status {
+    padding: 8px 15px 8px 26px;
+    border-radius: 7px;
+    font-weight: 500;
+    font-size: 13px;
+    position: relative;
+    border: 1px solid;
+    display: inline-block
+}
+
+.TableList table tr td .Status:before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 10px;
+    top: 14px;
+    left: 12px
+}
+
+.TableList table tr td .Status.Green {
+    /* background-color: #E1F4EF; */
+    color: #29896E
+}
+
+.TableList table tr td .Status.Green:before {
+    background-color: #29896E
+}
+
+.TableList table tr td .Status.Yellow {
+    /* background-color: #FDF3E2; */
+    color: #B58330
+}
+
+.TableList table tr td .Status.Yellow:before {
+    background-color: #B58330
+}
+
+.TableList table tr td .Action {
+    display: flex;
+    align-items: center
+}
+
+.TableList table tr td .Action a {
+    max-width: 25px;
+    margin: 0 5px
+}
+
+.TableList table tr td .ComapnyIcon {
+    display: inline-block;
+    width: 40px;
+    margin: 0 10px 0 0
+}
+
+.RequestArea .RequestHead {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 20px 0;
+    align-items: center
+}
+
+.RequestArea .RequestHead article h4 {
+    font-size: 22px;
+    color: #272727;
+    font-weight: 700;
+    margin: 0 0 5px 0
+}
+
+.RequestArea .RequestHead article p {
+    font-size: 14px;
+    color: #0F0F10;
+    font-weight: 500
+}
+
+.RequestArea .RequestHead aside {
+    display: flex;
+    align-items: center
+}
+
+.RequestArea .RequestHead aside button {
+    outline: 0;
+    border: 2px solid;
+    padding: 9px 20px;
+    border-radius: 8px;
+    margin: 0 10px 0 0
+}
+
+.RequestArea .RequestHead aside button.Profile {
+    border-color: #5B415E;
+    background-color: #fff;
+    color: #5B415E
+}
+
+.RequestArea .RequestHead aside button.Bid {
+    background: #5B415E;
+    color: #fff;
+    border-color: #5B415E
+}
+
+.RequestArea .RequestHead aside a {
+    display: inline-block;
+    width: 25px
+}
+
+.RequestArea .RequestBox {
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 0 20px 0
+}
+
+.RequestArea .RequestBox .RequestCategory {
+    display: flex
+}
+
+.RequestArea .RequestBox .RequestCategory aside {
+    width: 100%
+}
+
+.RequestArea .RequestBox .RequestCategory aside p {
+    color: #888E9E;
+    font-size: 13px;
+    font-weight: 400;
+    margin: 0 0 7px 0
+}
+
+.RequestArea .RequestBox .RequestCategory aside h6 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0F0F10
+}
+
+.RequestArea .RequestBox .RequestCategory aside span.Status {
+    padding: 8px 15px 8px 30px;
+    border-radius: 7px;
+    font-weight: 500;
+    font-size: 13px;
+    position: relative;
+    border: 1px solid;
+    display: inline-block;
+    background-color: #FDF3E2;
+    color: #B58330;
+    line-height: 14px
+}
+
+.RequestArea .RequestBox .RequestCategory aside span.Status:before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 10px;
+    top: 11px;
+    left: 12px;
+    background-color: #B58330
+}
+
+.RequestArea .RequestBox .RequestDoc h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+    color: #0F0F10
+}
+
+.RequestArea .RequestBox .RequestDoc p {
+    margin: 0 0 15px 0;
+    font-weight: 500
+}
+
+.RequestArea .RequestBox .RequestDoc p span {
+    max-height: 35px;
+    margin: 0 10px 0 0
+}
+
+.RequestArea .RequestBox .RequestDesc h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+    color: #0F0F10
+}
+
+.RequestArea .RequestBox .RequestDesc h4 span {
+    display: inline-block;
+    width: 22px;
+    margin: 0 5px 0 0
+}
+
+.RequestArea .RequestBox .RequestDesc p {
+    color: #0F0F10;
+    line-height: 25px;
+    font-weight: 400
+}
+
+.RequestArea .RequestBox .RequestBid h5 {
+    font-size: 15px;
+    margin: 0 0 10px 0;
+    color: #0F0F10;
+    font-weight: 500
+}
+
+.RequestArea .RequestBox .RequestBid h6 {
+    text-align: right
+}
+
+.RequestArea .RequestBox .RequestBid h6 a {
+    color: #5B415E;
+    font-size: 14px;
+    font-weight: 500
+}
+
+.RequestArea .RequestBox .RequestBid .form-group {
+    margin: 0 0 20px 0;
+    position: relative
+}
+
+.RequestArea .RequestBox .RequestBid .form-group label {
+    font-weight: 500;
+    color: #0F0F10;
+    font-size: 14px;
+    display: block
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .form-control {
+    box-shadow: none;
+    border: 1px solid #d4d4d4;
+    height: auto;
+    padding: 11px 15px 11px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 7px
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .UploadBox aside {
+    box-shadow: none;
+    border: 1px solid #d4d4d4;
+    height: auto;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 7px;
+    background-color: #fff;
+    position: relative;
+    text-align: center;
+    margin: 0 0 10px 0
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .UploadBox aside input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    text-indent: -100px;
+    opacity: 0
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .UploadBox aside img {
+    max-height: 25px
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .UploadBox aside span {
+    display: block;
+    color: #888E9E;
+    margin: 5px 0 0 0
+}
+
+.RequestArea .RequestBox .RequestBid .form-group .UploadBox p {
+    color: #888E9E
+}
+
+.RequestArea .RequestBox .RequestBid button {
+    width: 350px;
+    outline: 0;
+    border: 2px solid #5B415E;
+    padding: 10px 0;
+    border-radius: 8px;
+    background: #5B415E;
+    color: #fff;
+    margin: auto;
+    display: block
+}
+
+.RequestArea .CoverBox {
+    margin: 0 0 25px 0
+}
+
+.RequestArea .CoverBox figure {
+    margin: 0
+}
+
+.RequestArea .CoverBox figure img {
+    width: 100%;
+}
+
+.RequestArea .CoverBox figcaption {
+    position: relative;
+    padding: 15px 0 0 210px
+}
+
+.RequestArea .CoverBox figcaption .Icon {
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    background-color: #fff;
+    border-radius: 50%;
+    padding: 7px;
+    top: -50px;
+    left: 80px
+}
+
+.RequestArea .CoverBox figcaption h4 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0F0F10
+}
+
+.RequestArea .CoverBox figcaption p {
+    color: #5B415E;
+    font-weight: 500
+}
+
+.RequestArea .CoverBox figcaption button {
+    float: right;
+    padding: 9px 17px;
+    border-radius: 5px;
+    border: none;
+    background-color: #5B415E;
+    color: #fff
+}
+
+.RequestArea .CoverBox figcaption button img {
+    width: 23px;
+    margin: 0 4px 0 0
+}
+
+
+.MessagesArea {
+    display: flex
+}
+
+.MessagesArea .MessagesLeft {
+    border: 1px solid #eaedf2;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 350px
+}
+
+.MessagesArea .MessagesLeft .MessagesHead {
+    border: 1px solid #F1F3F4;
+    background-color: #F8F9FA;
+    padding: 11px;
+    border-radius: 8px;
+    display: flex;
+    margin: 0 0 15px
+}
+
+.MessagesArea .MessagesLeft .MessagesHead span {
+    width: 20px
+}
+
+.MessagesArea .MessagesLeft .MessagesHead input {
+    width: 100%;
+    border: none;
+    outline: 0;
+    background-color: #fff0;
+    padding: 0 0 0 10px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody h4 {
+    color: #000;
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0 0 10px 0
+}
+
+.MessagesArea .MessagesLeft .MessagesBody h4 span {
+    color: #5B415E
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul {
+    height: calc(100vh - 283px);
+    overflow: auto;
+    margin: 0 -10px 0 0;
+    padding: 0 10px 0 0
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul::-webkit-scrollbar {
+    width: 5px;
+    height: 8px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul::-webkit-scrollbar-thumb {
+    background: #CED4DA;
+    border-radius: 10px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a {
+    padding: 15px;
+    display: block;
+    border: 1px solid #fff0;
+    border-radius: 10px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a h5 {
+    margin: 0 0 5px 0;
+    font-size: 14px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a h5 .Icon {
+    display: inline-block;
+    width: 35px;
+    margin: 0 5px 0 0
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a h5 strong {
+    color: #0F0F10;
+    font-weight: 600
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a h5 .Time {
+    float: right;
+    color: #9AA0A6;
+    font-weight: 500
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li a p {
+    color: #888E9E;
+    font-weight: 400;
+    line-height: 21px
+}
+
+.MessagesArea .MessagesLeft .MessagesBody ul li.Unread a {
+    background-color: #E2EFFF;
+    border-color: #B3D2FA
+}
+
+.MessagesArea .MessagesRight {
+    width: calc(100% - 350px);
+    padding: 0 0 0 20px;
+}
+
+.MessagesArea .MessagesRight .MessagesHead {
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.MessagesArea .MessagesRight .MessagesHead figcaption {
+    position: relative;
+    padding: 0 0 0 43px
+}
+
+.MessagesArea .MessagesRight .MessagesHead figcaption .Icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 35px
+}
+
+.MessagesArea .MessagesRight .MessagesHead figcaption h6 {
+    color: #1C1C1C;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 2px 0
+}
+
+.MessagesArea .MessagesRight .MessagesHead figcaption p {
+    color: #8E8E8E;
+    font-weight: 400;
+    font-size: 12px
+}
+
+.MessagesArea .MessagesRight .MessagesHead aside button {
+    border: none;
+    background: #fff0;
+    font-weight: 500;
+    color: #1C1C1C;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.MessagesArea .MessagesRight .MessagesHead aside button i {
+    margin: 0 6px 0 0;
+    font-size: 20px;
+}
+
+.MessagesArea .MessagesRight .MessagesBody {
+    padding: 15px 0;
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul {
+    height: calc(100vh - 327px);
+    overflow: auto;
+    padding: 0 20px 0 0;
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul::-webkit-scrollbar {
+    width: 5px;
+    height: 8px
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul::-webkit-scrollbar-thumb {
+    background: #CED4DA;
+    border-radius: 10px
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li {
+    position: relative;
+    padding: 10px 10px 10px 50px;
+    border-radius: 10px;
+    min-height: 54px;
+    width: 80%;
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li+li {
+    margin-top: 25px
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li .Icon {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    left: 10px;
+    top: 10px
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li p {
+    font-size: 15px;
+    color: #000
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li.OtherMessage {
+    background-color: #fff
+}
+
+.MessagesArea .MessagesRight .MessagesBody ul li.Mymessage {
+    background-color: #D0E5FF;
+    margin-left: auto;
+}
+
+.MessagesArea .MessagesRight .MessagesFooter {
+    text-align: center;
+    padding: 12px;
+    background-color: #fff;
+    display: flex;
+    position: relative;
+    border-radius: 10px;
+}
+
+.MessagesArea .MessagesRight .MessagesFooter input {
+    width: 100%;
+    background-color: #F8F9FA;
+    border: none;
+    font-size: 14px;
+    padding: 12px 70px 12px 15px;
+    outline: none;
+    border-radius: 8px;
+}
+
+.MessagesArea .MessagesRight .MessagesFooter button {
+    position: absolute;
+    right: 24px;
+    border: none;
+    background-color: #fff0;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 21px;
+}
+
+.MessagesArea .MessagesRight .MessagesFooter button img {
+    width: 25px;
+    margin: 0 5px 0 0
+}
+
+.SupportArea .SupportHead {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px
+}
+
+.SupportArea .SupportHead button {
+    float: right;
+    color: #5B415E;
+    font-weight: 500;
+    border: none;
+    background: #fff0;
+    outline: 0
+}
+
+.SupportArea .SupportHead h5 {
+    color: #000;
+    font-weight: 500;
+    font-size: 16px;
+    margin: 0 0 6px 0
+}
+
+.SupportArea .SupportHead h6 {
+    font-weight: 400;
+    color: #888E9E;
+    font-size: 14px;
+    margin: 0 0 7px 0
+}
+
+.SupportArea .SupportHead p {
+    font-size: 13px;
+    color: #000;
+    line-height: 21px
+}
+
+.MessagesArea.SupportArea .MessagesLeft .MessagesBody ul {
+    height: calc(100vh - 305px)
+}
+
+.MessagesArea.SupportArea .MessagesRight .MessagesBody ul {
+    height: calc(100vh - 390px)
+}
+
+.MeetingBox {
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 0 0 15px 0
+}
+
+.MeetingBox h5 {
+    color: #000;
+    font-weight: 500;
+    font-size: 16px;
+    margin: 0 0 20px 0;
+    letter-spacing: .4px
+}
+
+.MeetingBox ul li {
+    padding: 0 0 0 50px;
+    position: relative;
+    margin: 0 0 20px 0
+}
+
+.MeetingBox ul li .Icon {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    top: 0;
+    left: 0;
+    border-radius: 50px;
+    overflow: hidden
+}
+
+.MeetingBox ul li h6 {
+    color: #000;
+    font-weight: 500;
+    margin: 0 0 7px 0
+}
+
+.MeetingBox ul li p {
+    font-size: 13px;
+    color: #5C5F62;
+    display: flex;
+    align-items: center
+}
+
+.MeetingBox ul li p img {
+    max-width: 15px;
+    margin: 0 5px 0 0
+}
+
+.ChartBox {
+    border: 1px solid #EAEDF2;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0 0 15px 0
+}
+
+.ChartBox aside {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.ChartBox aside select {
+    border: 1px solid #ced3db;
+    padding: 7px 10px;
+    border-radius: 7px;
+    color: #666970;
+    font-weight: 500
+}
+
+.ChatLink a {
+    background-color: #D0E5FF;
+    position: relative;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center
+}
+
+.ChatLink a:before {
+    content: '\f105';
+    font-family: FontAwesome;
+    color: #000;
+    position: absolute;
+    top: 14px;
+    right: 20px;
+    font-size: 17px;
+    font-weight: 600
+}
+
+.ChatLink a span {
+    max-width: 22px;
+    margin: 0 10px 0 0
+}
+
+.ChatLink a strong {
+    color: #000;
+    font-weight: 500;
+    font-size: 16px
+}
+
+.Dashboard {
+    border-bottom: 1px solid #5B415E;
+    border-radius: 10px;
+    padding: 21px;
+    background-color: #fff;
+    margin: 0 0 20px 0
+}
+
+.Dashboard h5 {
+    font-size: 15px;
+    color: #323741;
+    margin: 0 0 15px 0
+}
+
+.Dashboard h5 img {
+    margin: -4px 4px 0 0
+}
+
+.Dashboard h5 span {
+    padding: 7px 12px 7px 12px;
+    border-radius: 7px;
+    font-weight: 500;
+    font-size: 12px;
+    position: relative;
+    border: 1px solid;
+    display: inline-block;
+    background-color: #E1F4EF;
+    color: #29896E;
+    float: right
+}
+
+.Dashboard h5 span img {
+    margin: 0
+}
+
+.Dashboard h6 {
+    font-size: 20px;
+    color: #0F0F10;
+    font-weight: 600;
+    margin: 0 0 5px 0
+}
+
+.Dashboard p {
+    color: #888E9E;
+    font-weight: 400
+}
+
+
+
+
+
+
+
+
+
+
+.CalendarArea {
+    display: flex
+}
+
+.CalendarArea .CalendarLeft {
+    width: 285px;
+    background-color: #5B415E
+}
+
+.CalendarArea .CalendarLeft .Logo {
+    border-bottom: 1px solid #E7E7EC;
+    padding: 15px 15px
+}
+
+.CalendarArea .CalendarLeft .Calendar {
+    padding: 15px;
+    border-bottom: 1px solid #E7E7EC
+}
+
+.CalendarArea .CalendarLeft .Calendar aside {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5px;
+    margin: 0 0 10px
+}
+
+.CalendarArea .CalendarLeft .Calendar aside button {
+    width: 30px;
+    height: 30px;
+    background-color: #F5F5F5;
+    border-radius: 5px;
+    border: none;
+    color: #000;
+    font-size: 20px;
+    font-weight: 700
+}
+
+.CalendarArea .CalendarLeft .Calendar aside strong {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul {
+    display: flex;
+    flex-wrap: wrap
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul li {
+    width: calc(100% / 7)
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul li span {
+    width: 36px;
+    height: 36px;
+    display: block;
+    color: #fff;
+    font-weight: 500;
+    font-size: 13px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul li span:before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    position: absolute;
+    background-color: red;
+    border-radius: 10px;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    display: none
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul li.active span {
+    background-color: #fff;
+    color: #000
+}
+
+.CalendarArea .CalendarLeft .Calendar article ul li.active span:before {
+    display: block
+}
+
+.CalendarArea .CalendarLeft .Plan {
+    padding: 15px
+}
+
+.CalendarArea .CalendarLeft .Plan article {
+    border: 1px solid #F1F3F4;
+    background-color: #fff0;
+    padding: 11px;
+    border-radius: 8px;
+    display: flex;
+    margin: 0 0 15px
+}
+
+.CalendarArea .CalendarLeft .Plan article span {
+    width: 20px;
+    filter: brightness(0) invert(1)
+}
+
+.CalendarArea .CalendarLeft .Plan article input {
+    width: 100%;
+    border: none;
+    outline: 0;
+    background-color: #fff0;
+    padding: 0 0 0 10px;
+    font-weight: 500;
+    color: #fff
+}
+
+.CalendarArea .CalendarLeft .Plan article input::placeholder {
+    color: #FFF6;
+    opacity: 1
+}
+
+.CalendarArea .CalendarLeft .Plan article input::-ms-input-placeholder {
+    color: #FFF6
+}
+
+.CalendarArea .CalendarLeft .Plan h6 {
+    color: #fff;
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    font-weight: 500
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button {
+    width: 100%;
+    text-align: left;
+    padding: 14px 15px;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+    background: #fff0;
+    font-weight: 500;
+    display: flex;
+    align-items: center
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button span {
+    width: 20px;
+    height: 20px;
+    border: 2px solid;
+    display: inline-block;
+    border-radius: 5px;
+    margin: 0 10px 0 0
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button.active {
+    background-color: #fff;
+    color: #000
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button.Red span {
+    border-color: #FF655E;
+    background-color: #FF655E1A
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button.Yellow span {
+    border-color: #FFB503;
+    background-color: #FFB5031A
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button.Green span {
+    border-color: #52A100;
+    background-color: #52A1001A
+}
+
+.CalendarArea .CalendarLeft .Plan ul li button.White span {
+    border-color: #FFF;
+    background-color: #1359A11A
+}
+
+.CalendarArea .CalendarRight {
+    width: calc(100% - 275px)
+}
+
+.CalendarArea .CalendarRight .CalendarTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px;
+    border-bottom: 1px solid #E7E7EC
+}
+
+.CalendarArea .CalendarRight .CalendarTitle aside {
+    display: flex;
+    align-items: center
+}
+
+.CalendarArea .CalendarRight .CalendarTitle aside p {
+    /* color: #1C1C1C; */
+    font-size: 16px;
+    font-weight: 500
+}
+
+/* .CalendarArea .CalendarRight .CalendarTitle aside p span {
+    color: #8E8E8E
+} */
+
+.CalendarArea .CalendarRight .CalendarTitle aside button {
+    width: 30px;
+    height: 30px;
+    background-color: #fff0;
+    border-radius: 5px;
+    border: none;
+    color: #4F5B80;
+    font-size: 20px;
+    font-weight: 700
+}
+
+.CalendarArea .CalendarRight .CalendarTitle article button {
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: none;
+    margin: 0 0 0 10px;
+    font-weight: 500
+}
+
+.CalendarArea .CalendarRight .CalendarTitle article button.ListView {
+    background: #fff0
+}
+
+.CalendarArea .CalendarRight .CalendarTitle article button.ListView span {
+    display: inline-block;
+    width: 30px;
+    margin: 0 10px 0 0
+}
+
+.CalendarArea .CalendarRight .CalendarTitle article button.AddEvent {
+    background-color: #5B415E;
+    color: #fff
+}
+
+/* .EventBox {
+  
+} */
+
+.EventBox .EventBody {
+    overflow: auto;
+    /* padding: 15px 15px 15px 15px; */
+    /* margin: 0 16px 0 0; */
+}
+
+.EventBox .EventBody::-webkit-scrollbar {
+    width: 5px;
+    height: 8px
+}
+
+.EventBox .EventBody::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.EventBox .EventBody::-webkit-scrollbar-thumb {
+    background: #CED4DA;
+    border-radius: 10px
+}
+
+.EventBox .EventHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 15px 10px;
+}
+
+.EventBox .EventHead h4 {
+    color: #1C1C1C;
+    font-size: 20px;
+    font-weight: 600
+}
+
+.EventBox .EventHead button {
+    border: none;
+    background: #fff0;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #4F5B80
+}
+
+.EventBox .EventBody .form-group .form-control {
+    border: 2px solid #E7E7EC;
+    padding: 10px 15px;
+    box-shadow: none;
+    border-radius: 8px;
+    height: auto;
+    font-size: 14px;
+    font-weight: 500;
+    resize: none;
+    min-height: 50px
+}
+
+.EventBox .EventBody .form-group .form-control:focus {
+    border-color: #5B415E
+}
+
+.EventBox .EventBody .active {
+    border-color: #5B415E
+}
+
+.Participant {
+    position: relative
+}
+
+.Participant .ParticipantHead {
+    border: 2px solid #E7E7EC;
+    padding: 11px 15px 11px 45px;
+    border-radius: 10px;
+    position: relative;
+    min-height: 50px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.Participant .ParticipantHead span.Icon {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 20px
+}
+
+.Participant .ParticipantHead p {
+    font-weight: 500;
+    color: #877d7d;
+    font-size: 14px
+}
+
+.Participant .ParticipantHead ul {
+    margin: -4px 0 -4px 0;
+    display: none
+}
+
+.Participant .ParticipantHead ul li {
+    display: inline-flex;
+    border: 1px solid #ddd;
+    padding: 5px 7px;
+    border-radius: 40px;
+    line-height: 20px;
+    margin: 0 5px 0 0
+}
+
+.Participant .ParticipantHead ul li .Profile {
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    margin: 0 8px 0 0
+}
+
+.Participant .ParticipantHead ul li strong {
+    font-size: 13px;
+    font-weight: 500
+}
+
+.Participant .ParticipantHead ul li .Close {
+    margin: 0 4px 0 6px;
+    font-weight: 500
+}
+
+.Participant .ParticipantBody {
+    border: 2px solid #E7E7EC;
+    display: none;
+    top: 60px;
+    position: absolute;
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 12;
+}
+
+.Participant .ParticipantBody ul {
+    max-height: 300px;
+    overflow: auto;
+    margin: 0 0 0 0;
+    padding: 0 5px 0 0
+}
+
+.Participant .ParticipantBody ul::-webkit-scrollbar {
+    width: 5px;
+    height: 8px
+}
+
+.Participant .ParticipantBody ul::-webkit-scrollbar-track {
+    background: #fff
+}
+
+.Participant .ParticipantBody ul::-webkit-scrollbar-thumb {
+    background: #CED4DA;
+    border-radius: 10px
+}
+
+.Participant .ParticipantBody ul li button {
+    width: 100%;
+    border: none;
+    padding: 10px 10px 10px 54px;
+    position: relative;
+    text-align: left;
+    background: #fff;
+    border-radius: 9px
+}
+
+.Participant .ParticipantBody ul li button .Icon {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    left: 10px;
+    top: 10px
+}
+
+.Participant .ParticipantBody ul li button h6 {
+    font-size: 14px;
+    font-weight: 700
+}
+
+.Participant .ParticipantBody ul li button p {
+    color: #8E8E8E;
+    font-weight: 500;
+    font-size: 12px
+}
+
+.Participant .ParticipantBody ul li button:hover {
+    background-color: #F5F5F5
+}
+
+.Date {
+    position: relative;
+    border: 2px solid #E7E7EC;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.Date .DateHead {
+    padding: 11px 15px 11px 45px;
+    position: relative;
+    min-height: 50px;
+    cursor: pointer;
+    border-bottom: 2px solid #E7E7EC;
+}
+
+.Date .DateHead span {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 20px
+}
+
+.Date .DateHead p {
+    font-weight: 500;
+    color: #877d7d;
+    font-size: 14px
+}
+
+.Date .DateBody {
+    padding: 15px;
+}
+
+.Date .DateBody article {
+    display: flex;
+    align-items: center;
+}
+
+.Date .DateBody article+article {
+    margin-top: 10px
+}
+
+.Date .DateBody article span {
+    color: #475467;
+    font-size: 14px;
+    width: 90px;
+}
+
+/* .Date .DateBody article .form-control{} */
+
+
+
+
+.Recurrence {
+    position: relative
+}
+
+.Recurrence .RecurrenceHead {
+    border: 2px solid #E7E7EC;
+    padding: 11px 15px 11px 45px;
+    border-radius: 10px;
+    position: relative;
+    min-height: 50px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.Recurrence .RecurrenceHead span.Icon {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 20px
+}
+
+.Recurrence .RecurrenceHead p {
+    font-weight: 500;
+    color: #877d7d;
+    font-size: 14px
+}
+
+.Recurrence .RecurrenceBody {
+    border: 2px solid #E7E7EC;
+    display: none;
+    top: 60px;
+    position: absolute;
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 10;
+}
+
+.Recurrence .RecurrenceBody ul li button {
+    width: 100%;
+    border: none;
+    padding: 10px;
+    position: relative;
+    text-align: left;
+    background: #fff;
+    border-radius: 9px
+}
+
+.Recurrence .RecurrenceBody ul li button:hover {
+    background-color: #F5F5F5
+}
+
+
+.CalenderSet {
+    position: relative
+}
+
+.CalenderSet .CalenderSetHead {
+    border: 2px solid #E7E7EC;
+    padding: 11px 15px 11px 45px;
+    border-radius: 10px;
+    position: relative;
+    min-height: 50px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.CalenderSet .CalenderSetHead span.Icon {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 20px
+}
+
+.CalenderSet .CalenderSetHead p {
+    font-weight: 500;
+    color: #877d7d;
+    font-size: 14px
+}
+
+.CalenderSet .CalenderSetBody {
+    display: none;
+    border: 2px solid #E7E7EC;
+    top: 60px;
+    position: absolute;
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 9;
+}
+
+.CalenderSet .CalenderSetBody ul li button {
+    width: 100%;
+    text-align: left;
+    padding: 10px 10px;
+    border-radius: 8px;
+    border: none;
+    color: #000;
+    background: #fff0;
+    font-weight: 500;
+    display: flex;
+    align-items: center
+}
+
+.CalenderSet .CalenderSetBody ul li button span {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    border-radius: 5px;
+    margin: 0 10px 0 0
+}
+
+.CalenderSet .CalenderSetBody ul li button.active {
+    background-color: #fff;
+    color: #000
+}
+
+.CalenderSet .CalenderSetBody ul li button.Red span {
+    background-color: #FF655E;
+}
+
+.CalenderSet .CalenderSetBody ul li button.Yellow span {
+    background-color: #FFB503;
+}
+
+.CalenderSet .CalenderSetBody ul li button.Green span {
+    background-color: #52A100;
+}
+
+.CalenderSet .CalenderSetBody ul li button.White span {
+    background-color: #5B415E;
+}
+
+.CalenderSet .CalenderSetBody ul li button:hover {
+    background-color: #F5F5F5
+}
+
+
+.CalenderSet .CalenderSetBody h6 {
+    font-size: 14px;
+    color: #8E8E8E;
+    font-weight: 500;
+    margin: 15px 0 25px 0;
+}
+
+/* .CalenderSet .CalenderSetBody ol{} */
+.CalenderSet .CalenderSetBody ol li {
+    display: inline-block;
+    margin: 0 13px 0 0;
+}
+
+.CalenderSet .CalenderSetBody ol li button {
+    width: 12px;
+    height: 12px;
+    border: none;
+    border-radius: 50px;
+    padding: 3px;
+    position: relative;
+}
+
+.CalenderSet .CalenderSetBody ol li button:before {
+    content: '';
+    border: 1px solid #7D43FA;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: -4px;
+    left: -4px;
+    display: none;
+}
+
+.CalenderSet .CalenderSetBody ol li button.active:before {
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.EventBox .EventFooter {
+    display: flex;
+    gap: 10px;
+    background-color: #fff;
+    padding: 15px;
+}
+
+.EventBox .EventFooter button {
+    width: calc(100% / 2 - 35px);
+    border: 1px solid #E7E7EC;
+    background-color: transparent;
+    padding: 10px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475467;
+}
+
+
+.EventBox .EventFooter button img {
+    max-width: 18px;
+}
+
+
+.EventBox .EventFooter button span {
+    margin-left: 5px;
+}
+
+.EventBox .EventFooter button:first-child {
+    width: 50px;
+}
+
+.EventBox .EventFooter button:last-child {
+    background-color: #5B415E;
+    color: #fff;
+    border-color: #5B415E;
+}
+
+
+
+
+.ModalBox .modal-dialog .modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.ModalBox .SmallModal .modal-dialog {
+    max-width: 450px;
+    margin: 50px auto
+}
+
+.ModalBox .BigModal .modal-dialog {
+    max-width: 800px;
+    margin: 50px auto
+}
+
+.ModalBox .modal-dialog .Congratulations {
+    margin: 0;
+    text-align: center;
+    padding: 20px 20px 30px;
+}
+
+.ModalBox .modal-dialog .Congratulations img {
+    margin: 0;
+    max-width: 100px;
+}
+
+.ModalBox .modal-dialog .Congratulations h3 {
+    font-weight: 600;
+    font-size: 24px;
+    margin: 20px 0 20px;
+    color: #323741;
+}
+
+.ModalBox .modal-dialog .Congratulations p {
+    font-size: 15px;
+    color: #323741;
+    margin: 0 0 25px 0;
+    line-height: 26px;
+}
+
+.ModalBox .modal-dialog .Congratulations button {
+    width: 100%;
+    background: #5B415E;
+    border: none;
+    padding: 10px 0;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}

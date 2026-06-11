@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /ICX_Project/safe-vault
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /ICX_Project/safe-vault/index.html [L]
